@@ -1,5 +1,7 @@
 #**Welcome to the sbmanager wiki!**
 
+This is a Clutter and GTK3 Development fork of the original code.
+
 Sbmanager is a application that allows you to alter the icons on the springboard.it was a GTK2 application
 that showed off some of the libimobiledevice library's capability.
 
